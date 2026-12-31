@@ -1,0 +1,3 @@
+interface:
+  display_name: "noAI"
+  short_description: "撰写或润色技术文档、团队说明和工作汇报时，去掉 AI 腔"
